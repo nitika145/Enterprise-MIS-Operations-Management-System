@@ -1,0 +1,101 @@
+﻿Customer_ID,Customer_Name,Email,Segment,Region,Join_Date,Customer_Status
+CUS-0001,Ishaan Singh,customer001@example.com,Retail,South,2024-01-17,Active
+CUS-0002,Sara Mehta,customer002@example.com,Wholesale,North,2023-12-26,On Hold
+CUS-0003,Arjun Mehta,customer003@example.com,Wholesale,West,2024-04-24,Active
+CUS-0004,Reyansh Kapoor,customer004@example.com,Corporate,East,2025-10-03,Active
+CUS-0005,Anaya Singh,customer005@example.com,Retail,East,2022-03-21,On Hold
+CUS-0006,Diya Mehta,customer006@example.com,SMB,South,2023-09-18,Active
+CUS-0007,Diya Sharma,customer007@example.com,Wholesale,East,2023-11-04,Active
+CUS-0008,Aditya Kaur,customer008@example.com,Corporate,East,2025-10-23,Active
+CUS-0009,Aarav Verma,customer009@example.com,Corporate,West,2025-04-04,Active
+CUS-0010,Vivaan Verma,customer010@example.com,SMB,South,2023-10-05,On Hold
+CUS-0011,Vihaan Rao,customer011@example.com,Wholesale,South,2022-04-01,On Hold
+CUS-0012,Aarav Patel,customer012@example.com,Wholesale,South,2024-06-02,Active
+CUS-0013,Meera Das,customer013@example.com,Corporate,North,2023-09-08,Active
+CUS-0014,Ishaan Gupta,customer014@example.com,SMB,South,2025-02-09,Active
+CUS-0015,Aanya Rao,customer015@example.com,SMB,West,2025-06-14,Active
+CUS-0016,Kabir Patel,customer016@example.com,Retail,South,2023-08-11,Active
+CUS-0017,Ishaan Das,customer017@example.com,Corporate,East,2024-06-23,On Hold
+CUS-0018,Aanya Patel,customer018@example.com,SMB,West,2025-09-11,Active
+CUS-0019,Ira Patel,customer019@example.com,Corporate,North,2023-04-27,Active
+CUS-0020,Diya Mehta,customer020@example.com,Wholesale,North,2022-04-05,Active
+CUS-0021,Anika Das,customer021@example.com,Retail,East,2024-04-28,Active
+CUS-0022,Kabir Iyer,customer022@example.com,SMB,West,2022-10-30,Active
+CUS-0023,Vihaan Rao,customer023@example.com,Wholesale,West,2024-11-26,On Hold
+CUS-0024,Vivaan Patel,customer024@example.com,Wholesale,North,2024-07-23,Active
+CUS-0025,Riya Malhotra,customer025@example.com,Corporate,East,2025-06-08,On Hold
+CUS-0026,Riya Singh,customer026@example.com,SMB,East,2023-06-15,Active
+CUS-0027,Anaya Patel,customer027@example.com,SMB,West,2023-07-17,On Hold
+CUS-0028,Aditya Kapoor,customer028@example.com,Corporate,West,2023-07-11,Active
+CUS-0029,Meera Patel,customer029@example.com,Retail,West,2022-11-05,Active
+CUS-0030,Kabir Kapoor,customer030@example.com,Wholesale,West,2022-05-12,On Hold
+CUS-0031,Ishaan Gupta,customer031@example.com,SMB,East,2022-05-08,Active
+CUS-0032,Ishaan Rao,customer032@example.com,Retail,East,2024-09-03,Active
+CUS-0033,Sara Kaur,customer033@example.com,SMB,East,2025-01-07,Active
+CUS-0034,Anika Mehta,customer034@example.com,Corporate,East,2024-09-21,Active
+CUS-0035,Kabir Gupta,customer035@example.com,SMB,West,2024-08-15,Active
+CUS-0036,Aarav Rao,customer036@example.com,Retail,North,2025-08-09,On Hold
+CUS-0037,Arjun Iyer,customer037@example.com,Wholesale,North,2023-06-17,On Hold
+CUS-0038,Meera Mehta,customer038@example.com,SMB,South,2023-11-23,On Hold
+CUS-0039,Anaya Rao,customer039@example.com,Corporate,North,2024-08-21,Active
+CUS-0040,Vivaan Gupta,customer040@example.com,Wholesale,North,2025-08-27,Active
+CUS-0041,Aarav Mehta,customer041@example.com,Wholesale,North,2025-06-26,Active
+CUS-0042,Diya Singh,customer042@example.com,SMB,North,2025-03-01,Active
+CUS-0043,Riya Kapoor,customer043@example.com,Corporate,South,2022-12-10,Active
+CUS-0044,Reyansh Kaur,customer044@example.com,Retail,North,2023-10-01,On Hold
+CUS-0045,Kabir Kapoor,customer045@example.com,Wholesale,North,2025-04-27,Active
+CUS-0046,Vihaan Kapoor,customer046@example.com,Corporate,North,2025-03-05,Active
+CUS-0047,Sara Patel,customer047@example.com,SMB,South,2022-05-22,Active
+CUS-0048,Aarav Rao,customer048@example.com,SMB,North,2024-06-06,Active
+CUS-0049,Riya Kapoor,customer049@example.com,Wholesale,East,2022-12-27,Active
+CUS-0050,Anika Iyer,customer050@example.com,SMB,South,2023-10-23,Active
+CUS-0051,Aditya Kaur,customer051@example.com,SMB,West,2024-08-09,On Hold
+CUS-0052,Meera Sharma,customer052@example.com,SMB,South,2023-01-08,On Hold
+CUS-0053,Aanya Gupta,customer053@example.com,Corporate,South,2023-07-27,Active
+CUS-0054,Aarav Patel,customer054@example.com,Wholesale,North,2023-05-10,On Hold
+CUS-0055,Anika Patel,customer055@example.com,Wholesale,East,2025-08-15,On Hold
+CUS-0056,Riya Sharma,customer056@example.com,Retail,South,2023-03-30,On Hold
+CUS-0057,Diya Kaur,customer057@example.com,Corporate,East,2025-02-07,Active
+CUS-0058,Ishaan Kapoor,customer058@example.com,Corporate,South,2024-07-18,Active
+CUS-0059,Ira Kaur,customer059@example.com,Wholesale,North,2023-01-30,Active
+CUS-0060,Vihaan Kapoor,customer060@example.com,Wholesale,West,2023-03-20,On Hold
+CUS-0061,Anaya Kapoor,customer061@example.com,Corporate,North,2023-02-02,Active
+CUS-0062,Diya Gupta,customer062@example.com,Wholesale,South,2022-01-29,Active
+CUS-0063,Anaya Sharma,customer063@example.com,Retail,South,2022-09-16,On Hold
+CUS-0064,Vihaan Sharma,customer064@example.com,Corporate,East,2024-09-07,On Hold
+CUS-0065,Meera Singh,customer065@example.com,Retail,South,2024-09-05,Active
+CUS-0066,Aditya Rao,customer066@example.com,SMB,North,2025-03-27,Active
+CUS-0067,Arjun Singh,customer067@example.com,Corporate,North,2023-05-24,Active
+CUS-0068,Ishaan Das,customer068@example.com,Wholesale,East,2024-07-11,On Hold
+CUS-0069,Ira Das,customer069@example.com,SMB,South,2025-03-10,Active
+CUS-0070,Vihaan Mehta,customer070@example.com,Wholesale,South,2025-09-14,Active
+CUS-0071,Reyansh Mehta,customer071@example.com,Wholesale,North,2022-11-17,Active
+CUS-0072,Ishaan Iyer,customer072@example.com,SMB,South,2022-03-08,Active
+CUS-0073,Ira Kapoor,customer073@example.com,Corporate,East,2022-05-26,Active
+CUS-0074,Anaya Malhotra,customer074@example.com,Wholesale,East,2022-08-24,Active
+CUS-0075,Arjun Kaur,customer075@example.com,Wholesale,North,2022-05-03,Active
+CUS-0076,Ira Das,customer076@example.com,Corporate,East,2022-09-12,On Hold
+CUS-0077,Ira Kapoor,customer077@example.com,SMB,South,2024-10-21,On Hold
+CUS-0078,Riya Verma,customer078@example.com,Retail,East,2023-10-23,Active
+CUS-0079,Aarav Verma,customer079@example.com,Wholesale,North,2025-10-08,Active
+CUS-0080,Vivaan Singh,customer080@example.com,SMB,East,2023-07-24,Active
+CUS-0081,Ishaan Malhotra,customer081@example.com,SMB,North,2024-08-20,Active
+CUS-0082,Ishaan Gupta,customer082@example.com,Corporate,North,2022-11-26,Active
+CUS-0083,Ishaan Kapoor,customer083@example.com,SMB,South,2025-09-18,On Hold
+CUS-0084,Vivaan Iyer,customer084@example.com,Retail,South,2023-06-01,Active
+CUS-0085,Vihaan Rao,customer085@example.com,Retail,East,2024-04-26,Active
+CUS-0086,Aanya Patel,customer086@example.com,Corporate,East,2025-07-04,On Hold
+CUS-0087,Vivaan Mehta,customer087@example.com,Corporate,West,2023-08-13,On Hold
+CUS-0088,Anika Verma,customer088@example.com,Retail,West,2022-11-21,Active
+CUS-0089,Aarav Patel,customer089@example.com,SMB,North,2023-04-06,Active
+CUS-0090,Riya Verma,customer090@example.com,Wholesale,East,2023-08-21,Active
+CUS-0091,Ishaan Iyer,customer091@example.com,SMB,West,2024-07-24,Active
+CUS-0092,Kabir Mehta,customer092@example.com,Wholesale,North,2023-07-20,On Hold
+CUS-0093,Meera Patel,customer093@example.com,Corporate,North,2023-08-03,Active
+CUS-0094,Anika Singh,customer094@example.com,SMB,East,2023-12-08,Active
+CUS-0095,Kabir Iyer,customer095@example.com,Corporate,West,2023-05-05,On Hold
+CUS-0096,Diya Rao,customer096@example.com,Retail,South,2024-08-26,On Hold
+CUS-0097,Kabir Malhotra,customer097@example.com,Wholesale,East,2022-03-17,Active
+CUS-0098,Meera Verma,customer098@example.com,SMB,North,2024-12-13,On Hold
+CUS-0099,Aarav Kapoor,customer099@example.com,Wholesale,East,2025-09-02,Active
+CUS-0100,Aditya Iyer,customer100@example.com,Corporate,South,2025-06-30,On Hold
